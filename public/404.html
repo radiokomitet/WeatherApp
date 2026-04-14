@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>SkyCast - Weather Dashboard</title>
+    <script>
+      var path = window.location.pathname.replace('/WeatherApp/', '');
+      if (path && path !== '/' && !path.includes('.')) {
+        window.location.replace('/WeatherApp/');
+      }
+    </script>
+  </head>
+  <body>
+    Redirecting...
+  </body>
+</html>
