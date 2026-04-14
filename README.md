@@ -2,6 +2,10 @@
 
 > SkyCast is a lightweight weather dashboard built with plain JavaScript, HTML5, CSS3, and Babel. It delivers live weather information with a clean glassmorphism interface.
 
+
+## Link to check out live:
+https://radiokomitet.github.io/WeatherApp/
+
 ## Features
 
 - Display weather for a curated global city list without manual search
@@ -64,6 +68,3 @@ When the page loads, SkyCast fetches weather data for New York, London, Tokyo, S
 - The app displays weather for five preset global cities on page load.
 - Weather updates automatically when you refresh the page.
 
-## License
-
-ISC
